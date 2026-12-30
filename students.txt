@@ -1,0 +1,5 @@
+Roll No: 101, Name: Arun Kumar, Department: Computer Science, Email: arun101@example.com
+Roll No: 102, Name: Priya Sharma, Department: Information Technology, Email: priya102@example.com
+Roll No: 103, Name: Rahul Raj, Department: Electronics, Email: rahul103@example.com
+Roll No: 104, Name: Divya S, Department: Computer Science, Email: divya104@example.com
+Roll No: 105, Name: Karthik M, Department: Information Technology, Email: karthik105@example.com
